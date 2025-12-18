@@ -1,0 +1,6 @@
+@BooksWepApi_HostAddress = http://localhost:5296
+
+GET {{BooksWepApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
